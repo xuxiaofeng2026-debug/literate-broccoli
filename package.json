@@ -1,0 +1,12 @@
+{
+  "name": "ovo-chatslo-web",
+  "version": "3.0.23",
+  "description": "OVO 聊天室 Web 版 - 前端网页 + 后端服务（零依赖）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
